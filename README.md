@@ -1,3 +1,5 @@
+
+
 # OpenClaw APK
 
 A mobile Android launcher for OpenClaw AI assistant, built on Termux.
@@ -35,10 +37,10 @@ Since Android Studio doesn't run on ARM64, we use Docker containers with Android
 cd /home/orangepi/.openclaw/workspace/projects/openclaw-apk
 
 # Make build script executable
-chmod +x build-on-orangepi.sh
+chmod +x build-apk.sh
 
 # Build APK (first build downloads ~2GB, takes 15-20 minutes)
-./build-on-orangepi.sh
+./build-apk.sh
 ```
 
 **What happens:**
